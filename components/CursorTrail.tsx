@@ -1,10 +1,12 @@
 "use client";
 
-import { useCursorTracking } from "../hooks/useCursorTracking";
+import { CursorPoint } from "../hooks/useCursorTracking";
 
-export default function CursorTrail() {
-  const points = useCursorTracking();
+type Props = {
+  points: CursorPoint[];
+};
 
+export default function CursorTrail({ points }: Props) {
   return (
     <>
       {points.map((point, index) => {
