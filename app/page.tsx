@@ -1,8 +1,15 @@
-import Image from "next/image";
+'use client';
+
+import CursorTrail from "../components/CursorTrail";
+import { useCursorTracking } from "../hooks/useCursorTracking";
 
 export default function Home() {
+  const cursorPos = useCursorTracking();
+
   return (
-    <main className="min-h-screen bg-black text-white flex items-center justify-center">
+   <main className="relative min-h-screen bg-black text-white flex items-center justify-center overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.08),transparent_70%)]" />
+      <CursorTrail />
       <div className="max-w-3xl px-6 text-center">
         <h1 className="text-7xl font-light tracking-tight mb-6">
           Mirror
