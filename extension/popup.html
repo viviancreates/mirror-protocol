@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mirror</title>
+
+    <style>
+      body {
+        width: 260px;
+        padding: 20px;
+        background: black;
+        color: white;
+        font-family: Arial;
+      }
+
+      h1 {
+        font-size: 20px;
+        margin-bottom: 16px;
+      }
+
+      button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        background: white;
+        color: black;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        font-size: 14px;
+      }
+
+      #status {
+        margin-top: 16px;
+        color: #999;
+        font-size: 13px;
+      }
+
+      #timer {
+        margin-top: 8px;
+        color: #ccc;
+        font-size: 12px;
+      }
+
+      #eventCount {
+        margin-top: 4px;
+        color: #ccc;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Mirror</h1>
+
+    <button id="startBtn">
+      Start Reflection Session
+    </button>
+
+    <button id="endBtn">
+      End Reflection Session
+    </button>
+
+    <div id="status">
+      Mirror inactive
+    </div>
+
+    <div id="timer"></div>
+    <div id="eventCount"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

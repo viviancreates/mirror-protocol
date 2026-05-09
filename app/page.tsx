@@ -1,7 +1,8 @@
 "use client";
 
 import CursorTrail from "../components/CursorTrail";
-import SessionPanel from "../components/SessionPanel";
+import SessionHistory from "../components/SessionHistory";
+import MirrorControls from "../components/MirrorControls";
 import { useCursorTracking } from "../hooks/useCursorTracking";
 
 export default function Home() {
@@ -13,7 +14,9 @@ export default function Home() {
 
       <CursorTrail points={points} />
 
-      <SessionPanel points={points} />
+      <div className="absolute top-6 left-6">
+        <SessionHistory />
+      </div>
 
       <div className="max-w-3xl px-6 text-center z-10">
         <h1 className="text-7xl font-light tracking-tight mb-6">
@@ -24,9 +27,7 @@ export default function Home() {
           What does technology think you are?
         </p>
 
-        <button className="border border-neutral-700 px-6 py-3 rounded-full hover:bg-white hover:text-black transition-all duration-500">
-          Start Reflection Session
-        </button>
+        <MirrorControls />
       </div>
     </main>
   );

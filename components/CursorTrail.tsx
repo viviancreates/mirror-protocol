@@ -11,7 +11,7 @@ export default function CursorTrail({ points }: Props) {
     <>
       {points.map((point, index) => {
         const velocityScale = Math.min(point.velocity * 20, 40);
-
+        
         const size = 10 + velocityScale;
 
         let color = "rgba(255,255,255,0.15)";
